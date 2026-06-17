@@ -1,0 +1,961 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>SLNS Enterprises – The Right Choice for Cleaning Solution | Secunderabad</title>
+  <meta name="description" content="SLNS Enterprises – professional hospital and private linen washing, ironing, and delivery in Secunderabad, Telangana. Serving South Central Railway Hospital, KIMS Sunshine, Medicover, Kamineni Hospitals."/>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Outfit:wght@300;400;600;700;800&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --primary:       #0B3D91;
+      --primary-light: #1565C0;
+      --primary-soft:  #1976D2;
+      --accent:        #0288D1;
+      --accent-light:  #29B6F6;
+      --sky:           #E3F2FD;
+      --sky-deep:      #BBDEFB;
+      --white:         #FFFFFF;
+      --off-white:     #F8FBFF;
+      --text-dark:     #0D1B3E;
+      --text-mid:      #37474F;
+      --text-light:    #607D8B;
+      --border:        rgba(11,61,145,0.12);
+      --shadow-sm:     0 2px 12px rgba(11,61,145,0.08);
+      --shadow-md:     0 8px 32px rgba(11,61,145,0.14);
+      --shadow-lg:     0 20px 60px rgba(11,61,145,0.18);
+      --gradient-hero: linear-gradient(135deg, #0B3D91 0%, #0288D1 60%, #29B6F6 100%);
+      --radius: 16px; --radius-sm: 10px;
+      --transition: 0.3s cubic-bezier(0.4,0,0.2,1);
+    }
+    html { scroll-behavior: smooth; }
+    body { font-family:'Inter',sans-serif; background:var(--white); color:var(--text-dark); overflow-x:hidden; line-height:1.6; }
+    ::-webkit-scrollbar { width:6px; }
+    ::-webkit-scrollbar-track { background:var(--sky); }
+    ::-webkit-scrollbar-thumb { background:var(--primary-light); border-radius:10px; }
+    .container { max-width:1200px; margin:0 auto; padding:0 24px; }
+    .section-badge { display:inline-flex; align-items:center; gap:8px; background:var(--sky); color:var(--primary); font-size:0.78rem; font-weight:700; letter-spacing:0.1em; text-transform:uppercase; padding:6px 16px; border-radius:100px; border:1.5px solid var(--sky-deep); margin-bottom:14px; }
+    .section-title { font-family:'Outfit',sans-serif; font-size:clamp(1.8rem,4vw,2.8rem); font-weight:800; color:var(--text-dark); line-height:1.2; margin-bottom:14px; }
+    .section-title span { color:var(--primary-soft); }
+    .section-desc { font-size:1.05rem; color:var(--text-mid); max-width:600px; line-height:1.7; }
+    .section-header { text-align:center; margin-bottom:60px; }
+    .section-header .section-desc { margin:0 auto; }
+    .btn { display:inline-flex; align-items:center; gap:10px; padding:14px 28px; border-radius:50px; font-weight:600; font-size:0.95rem; cursor:pointer; border:none; text-decoration:none; transition:var(--transition); font-family:'Inter',sans-serif; }
+    .btn-primary { background:var(--white); color:var(--primary); box-shadow:var(--shadow-md); }
+    .btn-primary:hover { background:var(--sky); transform:translateY(-2px); box-shadow:var(--shadow-lg); }
+    .btn-outline { background:transparent; color:var(--white); border:2px solid rgba(255,255,255,0.6); }
+    .btn-outline:hover { background:rgba(255,255,255,0.12); border-color:var(--white); }
+    .img-placeholder {
+      width:100%; height:100%;
+      display:flex; flex-direction:column; align-items:center; justify-content:center;
+      background:linear-gradient(135deg, #e8f0fe 0%, #c5d8f8 100%);
+      border:2.5px dashed #90b4e8; border-radius:var(--radius);
+      color:var(--primary); gap:10px; padding:20px; text-align:center;
+    }
+    .img-placeholder i { font-size:2.8rem; opacity:0.45; }
+    .img-placeholder .ph-title { font-family:'Outfit',sans-serif; font-weight:700; font-size:0.9rem; color:var(--primary); opacity:0.75; }
+    .img-placeholder .ph-hint { font-size:0.72rem; color:var(--text-light); background:rgba(255,255,255,0.7); padding:4px 10px; border-radius:100px; margin-top:4px; }
+    .gallery-ph { min-height:220px; border-radius:var(--radius); overflow:hidden; }
+    .gallery-ph-lg { min-height:300px; }
+    .section-img-ph { width:100%; height:380px; border-radius:var(--radius); box-shadow:var(--shadow-md); }
+    .why-img-ph { height:420px; }
+    .team-ph { width:100%; height:250px; border-radius:0; }
+    #topbar { background:var(--primary); color:rgba(255,255,255,0.88); font-size:0.82rem; padding:8px 0; }
+    #topbar .container { display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px; }
+    .topbar-left,.topbar-right { display:flex; align-items:center; gap:16px; flex-wrap:wrap; }
+    .topbar-item { display:flex; align-items:center; gap:6px; }
+    .topbar-item i { color:var(--accent-light); font-size:0.8rem; }
+    .topbar-item a { color:rgba(255,255,255,0.88); text-decoration:none; }
+    .topbar-item a:hover { color:var(--white); }
+    #navbar { position:sticky; top:0; z-index:1000; background:rgba(255,255,255,0.97); backdrop-filter:blur(16px); border-bottom:1px solid var(--border); box-shadow:var(--shadow-sm); transition:var(--transition); }
+    #navbar .container { display:flex; align-items:center; justify-content:space-between; padding:10px 24px; }
+    .nav-logo { display:flex; align-items:center; gap:12px; text-decoration:none; }
+    .nav-logo-img { height:54px; width:auto; display:block; }
+    .nav-logo-text { display:flex; flex-direction:column; }
+    .nav-logo-name { font-family:'Outfit',sans-serif; font-size:1.25rem; font-weight:800; color:var(--primary); line-height:1; }
+    .nav-logo-tagline { font-size:0.62rem; color:var(--text-light); font-weight:500; letter-spacing:0.04em; margin-top:2px; }
+    .nav-links { display:flex; align-items:center; gap:4px; list-style:none; }
+    .nav-links a { text-decoration:none; color:var(--text-mid); font-weight:500; font-size:0.88rem; padding:7px 12px; border-radius:8px; transition:var(--transition); }
+    .nav-links a:hover,.nav-links a.active { color:var(--primary); background:var(--sky); }
+    .nav-cta { display:flex; align-items:center; }
+    .nav-phone { display:flex; align-items:center; gap:8px; background:var(--sky); color:var(--primary); padding:8px 16px; border-radius:50px; font-weight:700; font-size:0.88rem; text-decoration:none; border:1.5px solid var(--sky-deep); transition:var(--transition); }
+    .nav-phone:hover { background:var(--primary); color:var(--white); }
+    .hamburger { display:none; flex-direction:column; gap:5px; cursor:pointer; padding:5px; }
+    .hamburger span { display:block; width:24px; height:2px; background:var(--primary); border-radius:2px; transition:var(--transition); }
+    #hero { position:relative; min-height:100vh; background:var(--gradient-hero); display:flex; align-items:center; overflow:hidden; }
+    .hero-bubbles { position:absolute; inset:0; pointer-events:none; z-index:0; }
+    .bubble { position:absolute; border-radius:50%; background:rgba(255,255,255,0.07); animation:floatBubble linear infinite; }
+    @keyframes floatBubble { 0%{transform:translateY(100vh) scale(0);opacity:0} 10%{opacity:1} 90%{opacity:1} 100%{transform:translateY(-100px) scale(1);opacity:0} }
+    .hero-content { position:relative; z-index:1; display:grid; grid-template-columns:1fr 1fr; gap:60px; align-items:center; padding:100px 0; }
+    .hero-text { color:var(--white); }
+    .hero-badge { display:inline-flex; align-items:flex-start; gap:8px; background:rgba(255,255,255,0.15); color:rgba(255,255,255,0.95); backdrop-filter:blur(10px); border:1px solid rgba(255,255,255,0.25); font-size:0.76rem; font-weight:600; padding:10px 16px; border-radius:14px; margin-bottom:22px; line-height:1.6; }
+    .hero-badge .dot { width:8px; height:8px; border-radius:50%; background:#4FC3F7; animation:pulse 2s infinite; flex-shrink:0; margin-top:4px; }
+    @keyframes pulse { 0%,100%{opacity:1;transform:scale(1)} 50%{opacity:0.6;transform:scale(1.3)} }
+    .hero-title { font-family:'Outfit',sans-serif; font-size:clamp(2.2rem,5vw,3.6rem); font-weight:900; line-height:1.1; margin-bottom:10px; }
+    .hero-title .highlight { color:#90CAF9; }
+    .hero-tagline-sub { font-size:0.95rem; color:rgba(255,255,255,0.7); font-style:italic; margin-bottom:16px; }
+    .hero-desc { font-size:1.05rem; color:rgba(255,255,255,0.85); line-height:1.75; margin-bottom:36px; max-width:500px; }
+    .hero-actions { display:flex; gap:14px; flex-wrap:wrap; }
+    .hero-tags { display:flex; gap:12px; flex-wrap:wrap; margin-top:36px; }
+    .hero-tag { display:flex; align-items:center; gap:6px; background:rgba(255,255,255,0.12); color:rgba(255,255,255,0.9); padding:6px 14px; border-radius:100px; font-size:0.8rem; font-weight:600; border:1px solid rgba(255,255,255,0.2); }
+    .hero-tag i { color:#4FC3F7; font-size:0.75rem; }
+    .hero-visual { display:flex; flex-direction:column; gap:20px; align-items:center; }
+    .hero-logo-card { background:rgba(255,255,255,0.12); backdrop-filter:blur(20px); border:2px solid rgba(255,255,255,0.3); border-radius:24px; padding:24px 30px; text-align:center; width:100%; max-width:360px; box-shadow:0 20px 60px rgba(0,0,0,0.2); animation:floatCard 4s ease-in-out infinite; }
+    @keyframes floatCard { 0%,100%{transform:translateY(0)} 50%{transform:translateY(-12px)} }
+    .hero-logo-card img { width:100%; max-width:280px; height:auto; display:block; margin:0 auto; border-radius:12px; }
+    .hero-logo-ph { width:280px; max-width:100%; height:160px; margin:0 auto; background:rgba(255,255,255,0.15); border:2px dashed rgba(255,255,255,0.5); border-radius:16px; display:flex; flex-direction:column; align-items:center; justify-content:center; color:rgba(255,255,255,0.85); gap:8px; }
+    .hero-logo-ph i { font-size:2.5rem; opacity:0.6; }
+    .hero-logo-ph span { font-family:'Outfit',sans-serif; font-size:1rem; font-weight:800; letter-spacing:0.06em; }
+    .hero-logo-ph small { font-size:0.7rem; opacity:0.6; }
+    .hero-stats-row { display:grid; grid-template-columns:repeat(2,1fr); gap:12px; width:100%; max-width:360px; }
+    .hero-stat-box { background:rgba(255,255,255,0.1); backdrop-filter:blur(10px); border:1px solid rgba(255,255,255,0.2); border-radius:14px; padding:16px 10px; text-align:center; }
+    .hero-stat-num { font-family:'Outfit',sans-serif; font-size:1.7rem; font-weight:900; color:#90CAF9; }
+    .hero-stat-lbl { font-size:0.7rem; color:rgba(255,255,255,0.75); font-weight:500; line-height:1.3; margin-top:2px; }
+    #stats-bar { background:var(--primary); padding:32px 0; }
+    .stats-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:1px; background:rgba(255,255,255,0.15); border-radius:var(--radius); overflow:hidden; }
+    .stat-item { background:var(--primary); padding:28px 20px; text-align:center; transition:var(--transition); }
+    .stat-item:hover { background:var(--primary-light); }
+    .stat-icon { font-size:1.6rem; color:#90CAF9; margin-bottom:8px; }
+    .stat-num { font-family:'Outfit',sans-serif; font-size:2.4rem; font-weight:900; color:var(--white); line-height:1; }
+    .stat-num sup { font-size:1rem; }
+    .stat-lbl { font-size:0.82rem; color:rgba(255,255,255,0.75); margin-top:4px; font-weight:500; }
+    #about { padding:100px 0; background:var(--off-white); }
+    .about-grid { display:grid; grid-template-columns:1fr 1fr; gap:70px; align-items:center; }
+    .about-images { position:relative; }
+    .about-img-badge { position:absolute; bottom:-20px; left:-20px; background:var(--primary); color:var(--white); border-radius:var(--radius); padding:20px; box-shadow:var(--shadow-md); text-align:center; min-width:140px; }
+    .about-img-badge .num { font-family:'Outfit',sans-serif; font-size:2.2rem; font-weight:900; color:#90CAF9; }
+    .about-img-badge .lbl { font-size:0.75rem; color:rgba(255,255,255,0.8); line-height:1.3; }
+    .about-points { margin-top:28px; display:flex; flex-direction:column; gap:16px; }
+    .about-point { display:flex; align-items:flex-start; gap:14px; padding:16px 20px; background:var(--white); border-radius:var(--radius-sm); border:1px solid var(--border); transition:var(--transition); }
+    .about-point:hover { transform:translateX(6px); border-color:var(--accent-light); }
+    .about-point-icon { width:44px; height:44px; border-radius:12px; background:var(--sky); color:var(--primary); display:flex; align-items:center; justify-content:center; font-size:1.1rem; flex-shrink:0; }
+    .about-point-text h4 { font-weight:700; font-size:0.95rem; color:var(--text-dark); margin-bottom:3px; }
+    .about-point-text p { font-size:0.84rem; color:var(--text-light); line-height:1.5; }
+    #process { padding:100px 0; background:var(--white); }
+    .process-timeline { position:relative; margin-top:50px; }
+    .process-line { position:absolute; top:40px; left:50%; transform:translateX(-50%); width:2px; height:calc(100% - 80px); background:linear-gradient(to bottom, var(--primary), var(--accent-light)); z-index:0; }
+    .process-steps { display:flex; flex-direction:column; gap:50px; position:relative; z-index:1; }
+    .process-step { display:grid; grid-template-columns:1fr 80px 1fr; align-items:center; gap:30px; }
+    .process-step:nth-child(even) .step-card { order:3; }
+    .process-step:nth-child(even) .step-empty { order:1; }
+    .step-card { background:var(--white); border-radius:var(--radius); padding:28px 30px; box-shadow:var(--shadow-md); border:1px solid var(--border); transition:var(--transition); }
+    .step-card:hover { transform:translateY(-4px); box-shadow:var(--shadow-lg); border-color:var(--accent-light); }
+    .step-icon-top { font-size:2rem; color:var(--primary); margin-bottom:12px; }
+    .step-card h3 { font-family:'Outfit',sans-serif; font-size:1.15rem; font-weight:700; color:var(--text-dark); margin-bottom:8px; }
+    .step-card p { font-size:0.88rem; color:var(--text-mid); line-height:1.6; }
+    .step-center { display:flex; align-items:center; justify-content:center; }
+    .step-num { width:56px; height:56px; border-radius:50%; background:var(--gradient-hero); color:var(--white); display:flex; align-items:center; justify-content:center; font-family:'Outfit',sans-serif; font-size:1.3rem; font-weight:900; box-shadow:0 6px 20px rgba(11,61,145,0.35); }
+    .step-empty { display:flex; }
+    #services { padding:100px 0; background:var(--sky); }
+    .services-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:28px; }
+    .service-card { background:var(--white); border-radius:var(--radius); padding:36px 28px; box-shadow:var(--shadow-sm); border:1.5px solid transparent; transition:var(--transition); position:relative; overflow:hidden; }
+    .service-card::before { content:''; position:absolute; bottom:0; left:0; right:0; height:4px; background:var(--gradient-hero); transform:scaleX(0); transform-origin:left; transition:var(--transition); }
+    .service-card:hover::before { transform:scaleX(1); }
+    .service-card:hover { transform:translateY(-8px); box-shadow:var(--shadow-lg); border-color:var(--sky-deep); }
+    .service-icon { width:64px; height:64px; border-radius:18px; background:linear-gradient(135deg,var(--primary),var(--primary-soft)); color:var(--white); display:flex; align-items:center; justify-content:center; font-size:1.6rem; margin-bottom:20px; box-shadow:0 8px 24px rgba(11,61,145,0.25); }
+    .service-card h3 { font-family:'Outfit',sans-serif; font-size:1.1rem; font-weight:700; color:var(--text-dark); margin-bottom:10px; }
+    .service-card p { font-size:0.88rem; color:var(--text-mid); line-height:1.65; }
+    .service-tag { display:inline-flex; align-items:center; gap:6px; background:var(--sky); color:var(--primary); font-size:0.75rem; font-weight:700; padding:4px 10px; border-radius:100px; margin-top:16px; }
+    #clients { padding:90px 0; background:var(--white); }
+    .clients-list { display:grid; grid-template-columns:repeat(2,1fr); gap:20px; }
+    .client-card { background:var(--off-white); border-radius:var(--radius); padding:26px 28px; box-shadow:var(--shadow-sm); border:1.5px solid var(--border); display:flex; align-items:center; gap:18px; transition:var(--transition); }
+    .client-card:hover { transform:translateX(6px); border-color:var(--accent-light); box-shadow:var(--shadow-md); background:var(--white); }
+    .client-icon { width:56px; height:56px; border-radius:14px; flex-shrink:0; background:linear-gradient(135deg,var(--primary),var(--primary-soft)); color:var(--white); display:flex; align-items:center; justify-content:center; font-size:1.3rem; box-shadow:0 6px 16px rgba(11,61,145,0.25); }
+    .client-info h4 { font-family:'Outfit',sans-serif; font-size:1.02rem; font-weight:800; color:var(--text-dark); margin-bottom:3px; }
+    .client-info p { font-size:0.8rem; color:var(--text-light); font-weight:500; }
+    #gallery { padding:100px 0; background:var(--sky); }
+    .gallery-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:16px; }
+    .gallery-row { display:flex; gap:16px; flex-wrap:wrap; grid-column:span 2; }
+    .gallery-row .gallery-item { flex:1 1 0; min-width:0; }
+    .gallery-item { border-radius:var(--radius); overflow:hidden; position:relative; cursor:pointer; box-shadow:var(--shadow-sm); transition:var(--transition); }
+    .gallery-item:nth-child(1) { grid-column:span 2; }
+    .gallery-item img { width:100%; height:100%; object-fit:cover; transition:transform 0.6s cubic-bezier(0.4,0,0.2,1); display:block; min-height:220px; }
+    .gallery-item:nth-child(1) img { min-height:300px; }
+    .gallery-item:hover { box-shadow:var(--shadow-lg); }
+    .gallery-item:hover img { transform:scale(1.06); }
+    .gallery-overlay { position:absolute; inset:0; background:linear-gradient(to top,rgba(11,61,145,0.7) 0%,transparent 60%); opacity:0; transition:var(--transition); display:flex; align-items:flex-end; padding:20px; }
+    .gallery-item:hover .gallery-overlay { opacity:1; }
+    .gallery-overlay span { color:var(--white); font-weight:600; font-size:0.9rem; }
+    .gallery-item .img-placeholder { min-height:220px; border-radius:0; border:none; background:linear-gradient(135deg,#dde8f8 0%,#c0d4f0 100%); }
+    .gallery-item:nth-child(1) .img-placeholder { min-height:300px; }
+    #lightbox { display:none; position:fixed; inset:0; background:rgba(0,0,0,0.92); z-index:10000; align-items:center; justify-content:center; backdrop-filter:blur(8px); }
+    #lightbox.open { display:flex; }
+    #lightbox img { max-width:90vw; max-height:85vh; border-radius:var(--radius); box-shadow:var(--shadow-lg); }
+    #lightbox-close { position:absolute; top:20px; right:24px; color:var(--white); font-size:2rem; cursor:pointer; background:rgba(255,255,255,0.1); border:none; width:44px; height:44px; border-radius:50%; display:flex; align-items:center; justify-content:center; transition:var(--transition); }
+    #lightbox-close:hover { background:rgba(255,255,255,0.25); }
+    #team { padding:100px 0; background:var(--off-white); }
+    .team-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:32px; }
+    .team-card { background:var(--white); border-radius:var(--radius); box-shadow:var(--shadow-md); border:1px solid var(--border); overflow:hidden; transition:var(--transition); text-align:center; }
+    .team-card:hover { transform:translateY(-8px); box-shadow:var(--shadow-lg); }
+    .team-photo-wrap { width:100%; height:250px; overflow:hidden; }
+    .team-photo-wrap img { width:100%; height:100%; object-fit:cover; object-position:top center; display:block; }
+    .team-photo-wrap .img-placeholder { border-radius:0; border:none; min-height:250px; }
+    .team-info { padding:24px 20px 28px; }
+    .team-role-badge { display:inline-flex; align-items:center; gap:6px; background:var(--sky); color:var(--primary); font-size:0.72rem; font-weight:800; letter-spacing:0.1em; text-transform:uppercase; padding:4px 12px; border-radius:100px; border:1.5px solid var(--sky-deep); margin-bottom:10px; }
+    .team-name { font-family:'Outfit',sans-serif; font-size:1.12rem; font-weight:800; color:var(--text-dark); margin-bottom:8px; }
+    .team-desc { font-size:0.83rem; color:var(--text-light); line-height:1.6; }
+    #why-us { padding:100px 0; background:var(--white); }
+    .why-grid { display:grid; grid-template-columns:1fr 1fr; gap:50px; align-items:center; }
+    .why-features { display:grid; grid-template-columns:1fr 1fr; gap:20px; margin-top:28px; }
+    .why-card { background:var(--off-white); border-radius:var(--radius); padding:26px 22px; box-shadow:var(--shadow-sm); border:1px solid var(--border); transition:var(--transition); text-align:center; }
+    .why-card:hover { transform:translateY(-6px); box-shadow:var(--shadow-md); border-color:var(--accent-light); }
+    .why-card-icon { width:52px; height:52px; border-radius:16px; margin:0 auto 14px; background:linear-gradient(135deg,#E3F2FD,#BBDEFB); color:var(--primary); display:flex; align-items:center; justify-content:center; font-size:1.3rem; }
+    .why-card h4 { font-family:'Outfit',sans-serif; font-weight:700; font-size:0.98rem; color:var(--text-dark); margin-bottom:6px; }
+    .why-card p { font-size:0.82rem; color:var(--text-light); line-height:1.55; }
+    .why-image-section { position:relative; }
+    .why-image-section .img-placeholder { height:420px; }
+    .why-cert-badge { position:absolute; top:-18px; right:-18px; background:var(--primary); color:var(--white); width:100px; height:100px; border-radius:50%; display:flex; flex-direction:column; align-items:center; justify-content:center; text-align:center; box-shadow:var(--shadow-md); border:4px solid var(--white); z-index:2; }
+    .why-cert-badge i { font-size:1.4rem; color:#FFD54F; margin-bottom:4px; }
+    .why-cert-badge span { font-size:0.62rem; font-weight:700; color:rgba(255,255,255,0.9); line-height:1.2; }
+    .chemicals-strip { position:absolute; bottom:-18px; left:-18px; background:var(--white); border-radius:var(--radius-sm); padding:12px 16px; box-shadow:var(--shadow-md); border:1px solid var(--border); display:flex; align-items:center; gap:10px; z-index:2; }
+    .chemicals-strip i { font-size:1.4rem; color:var(--primary); }
+    .chemicals-strip-text h5 { font-size:0.82rem; font-weight:700; color:var(--text-dark); }
+    .chemicals-strip-text p { font-size:0.72rem; color:var(--text-light); }
+    #trust { padding:80px 0; background:var(--gradient-hero); color:var(--white); text-align:center; }
+    .trust-content { position:relative; z-index:1; }
+    .trust-title { font-family:'Outfit',sans-serif; font-size:clamp(1.8rem,4vw,2.8rem); font-weight:800; margin-bottom:16px; }
+    .trust-sub { font-size:1.05rem; color:rgba(255,255,255,0.8); max-width:600px; margin:0 auto 40px; line-height:1.7; }
+    .trust-values { display:flex; justify-content:center; gap:40px; flex-wrap:wrap; }
+    .trust-val { display:flex; flex-direction:column; align-items:center; gap:10px; }
+    .trust-val-icon { width:72px; height:72px; border-radius:50%; background:rgba(255,255,255,0.15); border:2px solid rgba(255,255,255,0.25); display:flex; align-items:center; justify-content:center; font-size:1.8rem; transition:var(--transition); }
+    .trust-val-icon:hover { background:rgba(255,255,255,0.25); transform:scale(1.1); }
+    .trust-val span { font-size:0.95rem; font-weight:700; letter-spacing:0.05em; }
+    #contact { padding:100px 0; background:var(--white); }
+    .contact-grid { display:grid; grid-template-columns:1fr 1fr; gap:60px; }
+    .contact-info { display:flex; flex-direction:column; gap:18px; }
+    .contact-info-item { display:flex; align-items:flex-start; gap:16px; padding:18px 20px; background:var(--off-white); border-radius:var(--radius-sm); border:1px solid var(--border); transition:var(--transition); }
+    .contact-info-item:hover { border-color:var(--accent-light); box-shadow:var(--shadow-sm); }
+    .contact-info-icon { width:48px; height:48px; border-radius:13px; flex-shrink:0; background:linear-gradient(135deg,var(--primary),var(--primary-soft)); color:var(--white); display:flex; align-items:center; justify-content:center; font-size:1rem; box-shadow:0 6px 16px rgba(11,61,145,0.25); }
+    .contact-info-text h4 { font-weight:700; font-size:0.82rem; color:var(--text-light); text-transform:uppercase; letter-spacing:0.06em; margin-bottom:4px; }
+    .contact-info-text p,.contact-info-text a { font-size:0.95rem; color:var(--text-dark); font-weight:600; text-decoration:none; line-height:1.55; }
+    .contact-info-text a:hover { color:var(--primary); }
+    .contact-logo-box { background:var(--sky); border-radius:var(--radius); padding:20px; text-align:center; border:1.5px solid var(--sky-deep); }
+    .contact-logo-box img { max-width:200px; width:100%; height:auto; }
+    .contact-logo-ph { height:100px; max-width:220px; margin:0 auto; }
+    .contact-form-card { background:var(--white); border-radius:var(--radius); padding:40px; box-shadow:var(--shadow-md); border:1px solid var(--border); }
+    .form-title { font-family:'Outfit',sans-serif; font-size:1.5rem; font-weight:800; color:var(--text-dark); margin-bottom:6px; }
+    .form-subtitle { font-size:0.88rem; color:var(--text-light); margin-bottom:28px; }
+    .form-group { margin-bottom:18px; }
+    .form-group label { display:block; font-size:0.85rem; font-weight:600; color:var(--text-mid); margin-bottom:6px; }
+    .form-group input,.form-group textarea,.form-group select { width:100%; padding:12px 16px; border-radius:var(--radius-sm); border:1.5px solid var(--border); background:var(--off-white); color:var(--text-dark); font-family:'Inter',sans-serif; font-size:0.92rem; transition:var(--transition); outline:none; }
+    .form-group input:focus,.form-group textarea:focus,.form-group select:focus { border-color:var(--primary-soft); background:var(--white); box-shadow:0 0 0 3px rgba(11,61,145,0.1); }
+    .form-group textarea { resize:vertical; min-height:110px; }
+    .form-row { display:grid; grid-template-columns:1fr 1fr; gap:16px; }
+    .form-submit { width:100%; padding:15px; background:var(--gradient-hero); color:var(--white); border:none; border-radius:50px; font-size:1rem; font-weight:700; cursor:pointer; font-family:'Inter',sans-serif; box-shadow:0 8px 24px rgba(11,61,145,0.35); transition:var(--transition); display:flex; align-items:center; justify-content:center; gap:10px; }
+    .form-submit:hover { transform:translateY(-2px); box-shadow:0 12px 32px rgba(11,61,145,0.45); }
+    #form-success { display:none; background:#E8F5E9; color:#2E7D32; border-radius:var(--radius-sm); padding:14px 18px; font-weight:600; font-size:0.92rem; margin-top:14px; text-align:center; }
+    #map-section iframe { width:100%; height:380px; border:none; display:block; filter:saturate(0.8); }
+    #footer { background:var(--primary); color:rgba(255,255,255,0.85); padding:60px 0 0; }
+    .footer-grid { display:grid; grid-template-columns:2fr 1fr 1fr 1fr; gap:40px; margin-bottom:50px; }
+    .footer-logo-img { height:60px; width:auto; filter:brightness(0) invert(1); margin-bottom:14px; display:block; }
+    .footer-logo-name { font-family:'Outfit',sans-serif; font-size:1.3rem; font-weight:900; color:var(--white); letter-spacing:0.05em; margin-bottom:14px; }
+    .footer-brand p { font-size:0.86rem; line-height:1.7; color:rgba(255,255,255,0.7); max-width:260px; margin-bottom:6px; }
+    .footer-tagline { font-size:0.78rem; font-style:italic; color:rgba(255,255,255,0.5); margin-bottom:18px; }
+    .footer-social { display:flex; gap:10px; }
+    .footer-social a { width:38px; height:38px; border-radius:10px; background:rgba(255,255,255,0.1); color:rgba(255,255,255,0.8); display:flex; align-items:center; justify-content:center; font-size:0.95rem; text-decoration:none; transition:var(--transition); border:1px solid rgba(255,255,255,0.15); }
+    .footer-social a:hover { background:var(--accent); color:var(--white); transform:translateY(-3px); }
+    .footer-col h4 { font-family:'Outfit',sans-serif; font-size:0.95rem; font-weight:800; color:var(--white); margin-bottom:18px; }
+    .footer-col ul { list-style:none; display:flex; flex-direction:column; gap:10px; }
+    .footer-col ul li a { color:rgba(255,255,255,0.68); text-decoration:none; font-size:0.85rem; transition:var(--transition); display:flex; align-items:center; gap:8px; }
+    .footer-col ul li a:hover { color:#90CAF9; transform:translateX(4px); }
+    .footer-col ul li a i { font-size:0.7rem; color:var(--accent-light); }
+    .footer-bottom { border-top:1px solid rgba(255,255,255,0.12); padding:22px 0; display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:10px; font-size:0.82rem; color:rgba(255,255,255,0.55); }
+    #whatsapp-float { position:fixed; bottom:28px; right:28px; z-index:9000; width:58px; height:58px; border-radius:50%; background:#25D366; color:var(--white); display:flex; align-items:center; justify-content:center; font-size:1.6rem; box-shadow:0 8px 28px rgba(37,211,102,0.4); text-decoration:none; transition:var(--transition); animation:waBounce 2s ease-in-out infinite; }
+    @keyframes waBounce { 0%,100%{transform:scale(1)} 50%{transform:scale(1.08)} }
+    #whatsapp-float:hover { transform:scale(1.15)!important; }
+    .wa-tooltip { position:absolute; right:70px; background:var(--text-dark); color:var(--white); font-size:0.78rem; font-weight:600; padding:6px 12px; border-radius:8px; white-space:nowrap; opacity:0; transition:var(--transition); pointer-events:none; }
+    #whatsapp-float:hover .wa-tooltip { opacity:1; }
+    #scroll-top { position:fixed; bottom:28px; left:28px; z-index:9000; width:46px; height:46px; border-radius:50%; background:var(--primary); color:var(--white); display:flex; align-items:center; justify-content:center; font-size:1rem; box-shadow:var(--shadow-md); cursor:pointer; border:none; opacity:0; transition:var(--transition); transform:translateY(10px); }
+    #scroll-top.visible { opacity:1; transform:translateY(0); }
+    .reveal { opacity:0; transform:translateY(30px); transition:opacity 0.6s ease,transform 0.6s ease; }
+    .reveal.visible { opacity:1; transform:translateY(0); }
+    @media(max-width:1024px){
+      .hero-content { grid-template-columns:1fr; text-align:center; padding:80px 0; }
+      .hero-visual,.hero-actions,.hero-tags { justify-content:center; }
+      .hero-desc { margin:0 auto 36px; }
+      .about-grid,.why-grid,.contact-grid { grid-template-columns:1fr; }
+      .services-grid { grid-template-columns:1fr 1fr; }
+      .stats-grid { grid-template-columns:repeat(3,1fr); }
+      .footer-grid { grid-template-columns:1fr 1fr; }
+      .team-grid { grid-template-columns:1fr 1fr; }
+      .clients-list { grid-template-columns:1fr; }
+      .process-step { grid-template-columns:1fr; }
+      .process-line { display:none; }
+      .process-step:nth-child(even) .step-card { order:0; }
+      .step-center { justify-content:center; margin-bottom:12px; }
+      .step-empty { display:none; }
+    }
+    @media(max-width:768px){
+      .nav-links,.nav-cta { display:none; }
+      .hamburger { display:flex; }
+      .nav-links.open { display:flex; flex-direction:column; position:absolute; top:100%; left:0; right:0; background:var(--white); border-bottom:1px solid var(--border); padding:16px 24px; gap:4px; box-shadow:var(--shadow-md); }
+      .services-grid { grid-template-columns:1fr; }
+      .why-features { grid-template-columns:1fr; }
+      .gallery-grid { grid-template-columns:1fr 1fr; }
+      .gallery-item:nth-child(1) { grid-column:span 2; }
+      .footer-grid { grid-template-columns:1fr; }
+      .stats-grid { grid-template-columns:1fr; }
+      .form-row { grid-template-columns:1fr; }
+      .team-grid { grid-template-columns:1fr; }
+      .topbar-right { display:none; }
+      .trust-values { gap:24px; }
+    }
+    @media(max-width:480px){
+      .gallery-grid { grid-template-columns:1fr; }
+      .gallery-item:nth-child(1) { grid-column:span 1; }
+    }
+  </style>
+</head>
+<body>
+ 
+<!-- TOP BAR -->
+<div id="topbar">
+  <div class="container">
+    <div class="topbar-left">
+      <div class="topbar-item"><i class="fas fa-map-marker-alt"></i> Yadhi Reddy Rice Mill Complex, Beside Sai Enclave, Thirumalgiri, Secunderabad – 500015</div>
+      <div class="topbar-item"><i class="fas fa-clock"></i> Workers: 6AM–6PM &nbsp;|&nbsp; Pickup: 7AM &nbsp;|&nbsp; Delivery: 7:30PM &nbsp;|&nbsp; 24/7 All Days</div>
+    </div>
+    <div class="topbar-right">
+      <div class="topbar-item"><i class="fas fa-phone"></i><a href="tel:+919502235652">+91 95022 35652</a></div>
+      <div class="topbar-item"><i class="fas fa-envelope"></i><a href="mailto:Slnscare25@gmail.com">Slnscare25@gmail.com</a></div>
+    </div>
+  </div>
+</div>
+ 
+<!-- NAVBAR -->
+<nav id="navbar" role="navigation">
+  <div class="container">
+    <a href="#hero" class="nav-logo">
+      <!--
+        ════════════════════════════════════════════════
+        LOGO — Save your logo file as:  images/logo.png
+        Supported formats: .png / .jpg / .jpeg / .webp
+        ════════════════════════════════════════════════
+      -->
+       <img src="images/logo.png" class="nav-logo-img" alt="SLNS Enterprises Logo"
+         onerror="this.style.display='none'"/>
+      <div class="nav-logo-text">
+        <span class="nav-logo-name">SLNS Enterprises</span>
+        <span class="nav-logo-tagline">The Right Choice for Cleaning Solution</span>
+      </div>
+    </a>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#process">Process</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#clients">Clients</a></li>
+      <li><a href="#gallery">Gallery</a></li>
+      <li><a href="#team">Team</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="nav-cta">
+      <a href="tel:+919502235652" class="nav-phone"><i class="fas fa-phone-alt"></i> Call Now</a>
+    </div>
+    <div class="hamburger" id="hamburger" role="button" tabindex="0">
+      <span></span><span></span><span></span>
+    </div>
+  </div>
+</nav>
+ 
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-bubbles" id="bubbles-container"></div>
+  <div class="container">
+    <div class="hero-content">
+      <div class="hero-text">
+        <div class="hero-badge">
+          <div class="dot"></div>
+          <div>Serving: <strong>South Central Railway Hospital</strong> · <strong>KIMS Sunshine</strong> · <strong>Medicover</strong> · <strong>Kamineni Hospital</strong></div>
+        </div>
+        <h1 class="hero-title">Professional<br/><span class="highlight">Hospital Linen</span><br/>Washing Services</h1>
+        <p class="hero-tagline-sub">— The Right Choice for Cleaning Solution —</p>
+        <p class="hero-desc">SLNS Enterprises delivers end-to-end hospital and private linen management — from tender-based collection to professional washing, ironing, and timely delivery. Your hygiene partner, every single day.</p>
+        <div class="hero-actions">
+          <a href="#contact" class="btn btn-primary"><i class="fas fa-envelope"></i> Get a Quote</a>
+          <a href="tel:+919502235652" class="btn btn-outline"><i class="fas fa-phone-alt"></i> +91 95022 35652</a>
+        </div>
+        <div class="hero-tags">
+          <span class="hero-tag"><i class="fas fa-check-circle"></i> 15+ Years Experience</span>
+          <span class="hero-tag"><i class="fas fa-check-circle"></i> Pickup &amp; Delivery 24/7</span>
+          <span class="hero-tag"><i class="fas fa-check-circle"></i> Private Laundry Accepted</span>
+          <span class="hero-tag"><i class="fas fa-check-circle"></i> Diversey Chemicals</span>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-logo-card">
+          <!--
+            ════════════════════════════════════════════════
+            HERO LOGO CARD — uses the same images/logo.png
+            If image loads: shows image. If missing: shows placeholder below.
+            ════════════════════════════════════════════════
+          -->
+          <img src="images/logo.png" alt="SLNS Enterprises" style="width:100%;max-width:280px;height:auto;border-radius:12px;"
+            onerror="this.style.display='none'; document.getElementById('hero-logo-ph').style.display='flex'"/>
+          <div id="hero-logo-ph" class="hero-logo-ph" style="display:none">
+            <i class="fas fa-image"></i>
+            <span>S.L.N.S ENTERPRISES</span>
+            <small>Add images/logo.png</small>
+          </div>
+        </div>
+        <div class="hero-stats-row">
+          <div class="hero-stat-box"><div class="hero-stat-num">15+</div><div class="hero-stat-lbl">Years Experience</div></div>
+          <div class="hero-stat-box"><div class="hero-stat-num">99%</div><div class="hero-stat-lbl">On-Time Delivery</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+ 
+<!-- STATS BAR -->
+<section id="stats-bar">
+  <div class="container">
+    <div class="stats-grid">
+      <div class="stat-item reveal"><div class="stat-icon"><i class="fas fa-tshirt"></i></div><div class="stat-num">5K<sup>+</sup></div><div class="stat-lbl">Linen Pieces / Day</div></div>
+      <div class="stat-item reveal"><div class="stat-icon"><i class="fas fa-calendar-check"></i></div><div class="stat-num">15<sup>+</sup></div><div class="stat-lbl">Years in Business</div></div>
+      <div class="stat-item reveal"><div class="stat-icon"><i class="fas fa-truck"></i></div><div class="stat-num">99<sup>%</sup></div><div class="stat-lbl">On-Time Deliveries</div></div>
+    </div>
+  </div>
+</section>
+ 
+<!-- ABOUT -->
+<section id="about">
+  <div class="container">
+    <div class="about-grid">
+      <div class="about-images reveal">
+        <!--
+          ════════════════════════════════════════════════
+          ABOUT SECTION IMAGE — Save as: images/facilities.jpg
+          ════════════════════════════════════════════════
+        -->
+             <img src="images/facilities.jpg" alt="SLNS Laundry Facility" style="width:100%;height:380px;object-fit:cover;border-radius:var(--radius);box-shadow:var(--shadow-lg);"
+               onerror="this.style.display='none'; document.getElementById('about-img-ph').style.display='flex'"/>
+             <div id="about-img-ph" class="img-placeholder section-img-ph" style="display:none">
+          <i class="fas fa-camera"></i>
+          <div class="ph-title">Facility Photo</div>
+          <div class="ph-hint">Save as: images/facilities.jpg</div>
+        </div>
+        <div class="about-img-badge">
+          <div class="num">100%</div>
+          <div class="lbl">Hygienic<br/>Process</div>
+        </div>
+      </div>
+      <div class="about-content reveal">
+        <div class="section-badge"><i class="fas fa-info-circle"></i> About Us</div>
+        <h2 class="section-title">Telangana's Trusted <span>Hospital Linen</span> Partner</h2>
+        <p class="section-desc">With over <strong>15 years of experience</strong>, SLNS Enterprises is headquartered at Yadhi Reddy Rice Mill Complex, Beside Sai Enclave, Thirumalgiri, Secunderabad – 500015. We specialise in hospital and private linen management, operating through official hospital tenders and also accepting private laundry.</p>
+        <div class="about-points">
+          <div class="about-point">
+            <div class="about-point-icon"><i class="fas fa-file-contract"></i></div>
+            <div class="about-point-text"><h4>Hospital Tenders &amp; Private Laundry</h4><p>We operate through official hospital tenders and also accept private/residential laundry — professional service for all clients.</p></div>
+          </div>
+          <div class="about-point">
+            <div class="about-point-icon"><i class="fas fa-flask"></i></div>
+            <div class="about-point-text"><h4>WHO-Grade Diversey Chemicals</h4><p>We use Diversey CLAX professional disinfection chemicals: Supremo Plus, Hypo, Neutra, Xtra Soft &amp; more.</p></div>
+          </div>
+          <div class="about-point">
+            <div class="about-point-icon"><i class="fas fa-industry"></i></div>
+            <div class="about-point-text"><h4>Industrial Facility</h4><p>Our facility in Thirumalgiri, Secunderabad is equipped with industrial washers, dryers, and flat-work ironers.</p></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+ 
+<!-- HOW WE WORK -->
+<section id="process">
+  <div class="container">
+    <div class="section-header reveal">
+      <div class="section-badge"><i class="fas fa-route"></i> Our Process</div>
+      <h2 class="section-title">How <span>We Work</span></h2>
+      <p class="section-desc">A seamless 5-step process ensuring your linen is always clean, sanitised, pressed, and delivered on time.</p>
+    </div>
+    <div class="process-timeline">
+      <div class="process-line"></div>
+      <div class="process-steps">
+        <div class="process-step">
+          <div class="step-card reveal"><div class="step-icon-top"><i class="fas fa-file-signature"></i></div><h3>Tender &amp; Agreement</h3><p>We engage with hospitals through an official tender process, signing a service agreement that outlines scope, frequency, and delivery timelines.</p></div>
+          <div class="step-center"><div class="step-num">1</div></div>
+          <div class="step-empty"></div>
+        </div>
+        <div class="process-step">
+          <div class="step-empty"></div>
+          <div class="step-center"><div class="step-num">2</div></div>
+          <div class="step-card reveal"><div class="step-icon-top"><i class="fas fa-truck"></i></div><h3>Linen Collection — 7:00 AM</h3><p>Our team visits every morning at 7:00 AM, collects all used linen, and transports it safely in sealed, hygienic bags.</p></div>
+        </div>
+        <div class="process-step">
+          <div class="step-card reveal"><div class="step-icon-top"><i class="fas fa-soap"></i></div><h3>Professional Washing</h3><p>Each item is machine-washed using Diversey's hospital-grade CLAX chemicals ensuring complete sanitation and colour preservation.</p></div>
+          <div class="step-center"><div class="step-num">3</div></div>
+          <div class="step-empty"></div>
+        </div>
+        <div class="process-step">
+          <div class="step-empty"></div>
+          <div class="step-center"><div class="step-num">4</div></div>
+          <div class="step-card reveal"><div class="step-icon-top"><i class="fas fa-wind"></i></div><h3>Drying &amp; Ironing</h3><p>Linen is machine-dried and pressed with industrial flat-work ironers — delivering wrinkle-free, crisp, professional results every time.</p></div>
+        </div>
+        <div class="process-step">
+          <div class="step-card reveal"><div class="step-icon-top"><i class="fas fa-box-open"></i></div><h3>Delivery — 7:30 PM</h3><p>Clean, packaged linen is delivered back by 7:30 PM daily — 24/7 including Sundays — ready for immediate use.</p></div>
+          <div class="step-center"><div class="step-num">5</div></div>
+          <div class="step-empty"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+ 
+<!-- SERVICES -->
+<section id="services">
+  <div class="container">
+    <div class="section-header reveal">
+      <div class="section-badge"><i class="fas fa-concierge-bell"></i> Our Services</div>
+      <h2 class="section-title">What We <span>Offer</span></h2>
+      <p class="section-desc">Comprehensive linen care for hospitals, private individuals, and commercial institutions — backed by 15+ years of expertise.</p>
+    </div>
+    <div class="services-grid">
+      <div class="service-card reveal"><div class="service-icon"><i class="fas fa-hospital"></i></div><h3>Hospital Linen Washing</h3><p>Complete washing &amp; sanitation of hospital linen — bed sheets, pillow covers, patient gowns, towels, surgical drapes using WHO-grade chemicals.</p><div class="service-tag"><i class="fas fa-star"></i> Core Service</div></div>
+      <div class="service-card reveal"><div class="service-icon"><i class="fas fa-home"></i></div><h3>Private Laundry</h3><p>We accept private and household laundry. Schedule a pickup — we wash, iron, and return with the same professional hospital standards.</p><div class="service-tag"><i class="fas fa-star"></i> Now Available</div></div>
+      <div class="service-card reveal"><div class="service-icon"><i class="fas fa-truck-pickup"></i></div><h3>Pickup &amp; Delivery</h3><p>Linen collected at 7:00 AM and clean linen delivered by 7:30 PM — 24 hours a day, 7 days a week, including all Sundays.</p><div class="service-tag"><i class="fas fa-star"></i> 24/7 Service</div></div>
+      <div class="service-card reveal"><div class="service-icon"><i class="fas fa-iron"></i></div><h3>Professional Ironing</h3><p>Industrial flat-work ironing ensures every piece is pressed to perfection — crisp, wrinkle-free, and presentation-ready for patients and staff.</p><div class="service-tag"><i class="fas fa-star"></i> Premium Finish</div></div>
+      <div class="service-card reveal"><div class="service-icon"><i class="fas fa-industry"></i></div><h3>Industrial &amp; Commercial Laundry</h3><p>Large-volume laundry for commercial institutions — handled efficiently with our industrial-grade machinery and skilled workforce.</p><div class="service-tag"><i class="fas fa-star"></i> High Volume</div></div>
+      <div class="service-card reveal"><div class="service-icon"><i class="fas fa-wind"></i></div><h3>Dry Cleaning</h3><p>Specialised dry-cleaning for delicate medical fabrics, uniforms, and clinical garments requiring gentle care beyond machine washing.</p><div class="service-tag"><i class="fas fa-star"></i> Specialised</div></div>
+      <div class="service-card reveal"><div class="service-icon"><i class="fas fa-file-contract"></i></div><h3>Tender-Based Contracts</h3><p>We operate through official hospital tenders providing documented service agreements, SLA-driven operations, and full compliance reporting.</p><div class="service-tag"><i class="fas fa-star"></i> Institutional</div></div>
+    </div>
+  </div>
+</section>
+ 
+<!-- OUR CLIENTS -->
+<section id="clients">
+  <div class="container">
+    <div class="section-header reveal">
+      <div class="section-badge"><i class="fas fa-handshake"></i> Our Clients</div>
+      <h2 class="section-title">Hospitals We <span>Proudly Serve</span></h2>
+      <p class="section-desc">Trusted linen partner of these leading hospitals — delivering hygiene and reliability every single day for 15+ years.</p>
+    </div>
+    <div class="clients-list">
+      <div class="client-card reveal"><div class="client-icon"><i class="fas fa-train"></i></div><div class="client-info"><h4>South Central Railway Hospital</h4><p>Lalaguda, Secunderabad</p></div></div>
+      <div class="client-card reveal"><div class="client-icon"><i class="fas fa-sun"></i></div><div class="client-info"><h4>KIMS Sunshine Hospital</h4><p>Begampet Branch, Hyderabad</p></div></div>
+      <div class="client-card reveal"><div class="client-icon"><i class="fas fa-heart-pulse"></i></div><div class="client-info"><h4>Medicover Hospital</h4><p>Madhapur – All Branches</p></div></div>
+      <div class="client-card reveal"><div class="client-icon"><i class="fas fa-hospital-user"></i></div><div class="client-info"><h4>Kamineni Hospital</h4><p>Hyderabad</p></div></div>
+    </div>
+  </div>
+</section>
+ 
+<!-- GALLERY -->
+<section id="gallery">
+  <div class="container">
+    <div class="section-header reveal">
+      <div class="section-badge"><i class="fas fa-images"></i> Our Facility</div>
+      <h2 class="section-title">Behind the <span>Scenes</span></h2>
+      <p class="section-desc">A look inside our laundry facility and our dedicated team at work in Thirumalgiri, Secunderabad.</p>
+    </div>
+    <div class="gallery-grid">
+      <!--
+        ════════════════════════════════════════════════
+        GALLERY IMAGES — Save your photos as:
+          images/gallery1.jpg  (large, spans 2 columns)
+          images/gallery2.jpg
+          images/gallery3.jpg
+          images/gallery4.jpg
+          images/gallery5.jpg
+        Supported formats: .jpg / .jpeg / .png / .webp
+        ════════════════════════════════════════════════
+      -->
+      <div class="gallery-item reveal">
+             <img src="images/gallery1.jpg" alt="SLNS Facility"
+             onclick="openLightbox('images/gallery1.jpg','Our Facility')"
+             onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'"/>
+             <div class="img-placeholder" style="display:none; min-height:300px; cursor:default;">
+          <i class="fas fa-camera"></i>
+          <div class="ph-title">Gallery Photo 1 (Large)</div>
+          <div class="ph-hint">Save as: images/gallery1.jpg</div>
+        </div>
+        <div class="gallery-overlay"><span><i class="fas fa-expand"></i> &nbsp;Our Facility</span></div>
+      </div>
+      <div class="gallery-item reveal">
+             <img src="images/gallery2.jpg" alt="Gallery 2"
+             onclick="openLightbox('images/gallery2.jpg','Gallery 2')"
+             onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'"/>
+             <div class="img-placeholder" style="display:none; min-height:220px; cursor:default;">
+          <i class="fas fa-camera"></i>
+          <div class="ph-title">Gallery Photo 2</div>
+          <div class="ph-hint">Save as: images/gallery2.jpg</div>
+        </div>
+        <div class="gallery-overlay"><span><i class="fas fa-expand"></i> &nbsp;Photo 2</span></div>
+      </div>
+      <div class="gallery-item reveal">
+             <img src="images/gallery3.jpg" alt="Gallery 3"
+             onclick="openLightbox('images/gallery3.jpg','Gallery 3')"
+             onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'"/>
+             <div class="img-placeholder" style="display:none; min-height:220px; cursor:default;">
+          <i class="fas fa-camera"></i>
+          <div class="ph-title">Gallery Photo 3</div>
+          <div class="ph-hint">Save as: images/gallery3.jpg</div>
+        </div>
+        <div class="gallery-overlay"><span><i class="fas fa-expand"></i> &nbsp;Photo 3</span></div>
+      </div>
+      <div class="gallery-row">
+        <div class="gallery-item reveal">
+            <img src="images/gallery4.jpg" alt="Gallery 4"
+            onclick="openLightbox('images/gallery4.jpg','Gallery 4')"
+            onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'"/>
+            <div class="img-placeholder" style="display:none; min-height:220px; cursor:default;">
+            <i class="fas fa-camera"></i>
+            <div class="ph-title">Gallery Photo 4</div>
+            <div class="ph-hint">Save as: images/gallery4.jpg</div>
+          </div>
+          <div class="gallery-overlay"><span><i class="fas fa-expand"></i> &nbsp;Photo 4</span></div>
+        </div>
+        <div class="gallery-item reveal">
+            <img src="images/gallery5.jpg" alt="Gallery 5"
+            onclick="openLightbox('images/gallery5.jpg','Gallery 5')"
+            onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'"/>
+            <div class="img-placeholder" style="display:none; min-height:220px; cursor:default;">
+            <i class="fas fa-camera"></i>
+            <div class="ph-title">Gallery Photo 5</div>
+            <div class="ph-hint">Save as: images/gallery5.jpg</div>
+          </div>
+          <div class="gallery-overlay"><span><i class="fas fa-expand"></i> &nbsp;Photo 5</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+ 
+<!-- LIGHTBOX -->
+<div id="lightbox" role="dialog" aria-modal="true" onclick="closeLightbox(event)">
+  <button id="lightbox-close" onclick="closeLightbox()" aria-label="Close"><i class="fas fa-times"></i></button>
+  <img id="lightbox-img" src="" alt=""/>
+</div>
+ 
+<!-- LEADERSHIP TEAM -->
+<section id="team">
+  <div class="container">
+    <div class="section-header reveal">
+      <div class="section-badge"><i class="fas fa-users"></i> Our Leadership</div>
+      <h2 class="section-title">Meet the <span>Team</span></h2>
+      <p class="section-desc">The people behind SLNS Enterprises — 15+ years of dedication, vision, and commitment to hygiene excellence.</p>
+    </div>
+    <div class="team-grid">
+      <!--
+        ════════════════════════════════════════════════
+        TEAM PHOTOS — Save as:
+          images/founder.jpg
+          images/cofounder.jpg
+        Supported formats: .jpg / .jpeg / .png / .webp
+        ════════════════════════════════════════════════
+      -->
+      <div class="team-card reveal">
+        <div class="team-photo-wrap">
+            <img src="images/founder.png" alt="Akkinulla Narendra Goud – Founder"
+            onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'"/>
+            <div class="img-placeholder" style="display:none; min-height:250px; border-radius:0;">
+            <i class="fas fa-user-tie"></i>
+            <div class="ph-title">Founder Photo</div>
+            <div class="ph-hint">Save as: images/founder.png</div>
+          </div>
+        </div>
+        <div class="team-info">
+          <div class="team-role-badge"><i class="fas fa-crown"></i> Founder</div>
+          <div class="team-name">Akkinulla Narendra Goud</div>
+          <p class="team-desc">Visionary founder with 15+ years of experience in hospital linen management. Built SLNS Enterprises from the ground up with a mission of hygiene, reliability, and trust.</p>
+        </div>
+      </div>
+      <div class="team-card reveal">
+        <div class="team-photo-wrap">
+            <img src="images/cofounder.jpg" alt="Akkinulla Hemanth Goud – Co-Founder"
+            onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'"/>
+            <div class="img-placeholder" style="display:none; min-height:250px; border-radius:0;">
+            <i class="fas fa-user-tie"></i>
+            <div class="ph-title">Co-Founder Photo</div>
+            <div class="ph-hint">Save as: images/cofounder.jpg</div>
+          </div>
+        </div>
+        <div class="team-info">
+          <div class="team-role-badge"><i class="fas fa-star"></i> Co-Founder</div>
+          <div class="team-name">Akkinulla Hemanth Goud</div>
+          <p class="team-desc">Co-founder driving operational excellence and growth across hospital partnerships. Ensures every client receives consistent, world-class service standards every day.</p>
+        </div>
+      </div>
+      <div class="team-card reveal">
+        <div class="team-photo-wrap">
+          <div class="img-placeholder" style="min-height:250px; border-radius:0; background:linear-gradient(135deg,#0B3D91,#1976D2);">
+            <i class="fas fa-user-circle" style="color:rgba(255,255,255,0.6);font-size:4rem;"></i>
+            <div class="ph-title" style="color:rgba(255,255,255,0.8);">Managing Director</div>
+          </div>
+        </div>
+        <div class="team-info">
+          <div class="team-role-badge"><i class="fas fa-briefcase"></i> Managing Director</div>
+          <div class="team-name">Akkinulla Amrutha</div>
+          <p class="team-desc">Managing Director overseeing day-to-day operations, client relationships, and the strategic direction of SLNS Enterprises.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+ 
+<!-- WHY CHOOSE US -->
+<section id="why-us">
+  <div class="container">
+    <div class="why-grid">
+      <div class="reveal">
+        <div class="section-badge"><i class="fas fa-thumbs-up"></i> Why Choose Us</div>
+        <h2 class="section-title">The SLNS <span>Difference</span></h2>
+        <p class="section-desc">We don't just wash linen — we guarantee hygiene, uphold trust, and deliver reliability that hospitals depend on.</p>
+        <div class="why-features">
+          <div class="why-card"><div class="why-card-icon"><i class="fas fa-bacteria"></i></div><h4>Hospital-Grade Hygiene</h4><p>Diversey CLAX chemicals eliminate 99.9% of pathogens — safe for patient contact.</p></div>
+          <div class="why-card"><div class="why-card-icon"><i class="fas fa-clock"></i></div><h4>24/7 On-Time Service</h4><p>Pickup 7AM, delivery 7:30PM — every day, 365 days including Sundays.</p></div>
+          <div class="why-card"><div class="why-card-icon"><i class="fas fa-cogs"></i></div><h4>Modern Machinery</h4><p>Industrial washers, tumble dryers, and flat-work ironers for perfect results at scale.</p></div>
+          <div class="why-card"><div class="why-card-icon"><i class="fas fa-handshake"></i></div><h4>Long-Term Partnerships</h4><p>15+ years of trusted relationships with hospitals built on transparency and quality.</p></div>
+        </div>
+      </div>
+      <div class="why-image-section reveal">
+        <!--
+          ════════════════════════════════════════════════
+          WHY US IMAGE — Reuse images/facilities.jpg or add images/whyus.jpg
+          ════════════════════════════════════════════════
+        -->
+             <img src="images/facilities.jpg" alt="SLNS Facility" style="width:100%;height:420px;object-fit:cover;border-radius:var(--radius);box-shadow:var(--shadow-lg);"
+               onerror="this.style.display='none'; document.getElementById('why-img-ph').style.display='flex'"/>
+             <div id="why-img-ph" class="img-placeholder why-img-ph" style="display:none;">
+          <i class="fas fa-camera"></i>
+          <div class="ph-title">Facility / Why-Us Photo</div>
+          <div class="ph-hint">Save as: images/facilities.jpg</div>
+        </div>
+        <div class="why-cert-badge"><i class="fas fa-award"></i><span>15+ Yrs<br/>Trusted</span></div>
+        <div class="chemicals-strip"><i class="fas fa-flask"></i><div class="chemicals-strip-text"><h5>Diversey CLAX Chemicals</h5><p>Professional hospital-grade disinfection</p></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+ 
+<!-- TRUST -->
+<section id="trust">
+  <div class="container trust-content">
+    <div class="section-badge" style="background:rgba(255,255,255,0.15);color:white;border-color:rgba(255,255,255,0.25)"><i class="fas fa-shield-alt"></i> Our Commitment</div>
+    <h2 class="trust-title">Built on Three Pillars</h2>
+    <p class="trust-sub">Every decision we make, every load we process, every delivery we make — is guided by our three core values.</p>
+    <div class="trust-values">
+      <div class="trust-val"><div class="trust-val-icon"><i class="fas fa-hand-sparkles"></i></div><span>HYGIENE</span></div>
+      <div class="trust-val"><div class="trust-val-icon"><i class="fas fa-shield-alt"></i></div><span>RELIABILITY</span></div>
+      <div class="trust-val"><div class="trust-val-icon"><i class="fas fa-handshake"></i></div><span>TRUST</span></div>
+    </div>
+    <div style="margin-top:44px"><a href="#contact" class="btn btn-primary"><i class="fas fa-envelope"></i> Partner With Us Today</a></div>
+  </div>
+</section>
+ 
+<!-- CONTACT -->
+<section id="contact">
+  <div class="container">
+    <div class="section-header reveal">
+      <div class="section-badge"><i class="fas fa-envelope"></i> Get In Touch</div>
+      <h2 class="section-title">Contact <span>SLNS Enterprises</span></h2>
+      <p class="section-desc">Ready to partner with us? Call, WhatsApp, or email. We respond quickly.</p>
+    </div>
+    <div class="contact-grid">
+      <div class="contact-info reveal">
+        <div class="contact-info-item"><div class="contact-info-icon"><i class="fas fa-phone-alt"></i></div><div class="contact-info-text"><h4>Phone</h4><a href="tel:+919502235652">+91 95022 35652</a></div></div>
+        <div class="contact-info-item"><div class="contact-info-icon"><i class="fab fa-whatsapp"></i></div><div class="contact-info-text"><h4>WhatsApp</h4><a href="https://wa.me/919502235652" target="_blank">+91 95022 35652 — Chat Now</a></div></div>
+        <div class="contact-info-item"><div class="contact-info-icon"><i class="fas fa-envelope"></i></div><div class="contact-info-text"><h4>Email</h4><a href="mailto:Slnscare25@gmail.com">Slnscare25@gmail.com</a></div></div>
+        <div class="contact-info-item"><div class="contact-info-icon"><i class="fas fa-map-marker-alt"></i></div><div class="contact-info-text"><h4>Address</h4><p>Yadhi Reddy Rice Mill Complex,<br/>Beside Sai Enclave, Thirumalgiri,<br/>Secunderabad, Telangana – 500015</p></div></div>
+        <div class="contact-info-item"><div class="contact-info-icon"><i class="fas fa-clock"></i></div><div class="contact-info-text"><h4>Timings</h4><p>Workers: 6:00 AM – 6:00 PM (All Days)<br/>Pickup: 7:00 AM daily<br/>Delivery: 7:30 PM daily<br/><strong>24/7 — Including Sundays</strong></p></div></div>
+        <div class="contact-logo-box">
+          <!--
+            ════════════════════════════════════════════════
+            CONTACT LOGO — uses images/logo.png
+            ════════════════════════════════════════════════
+          -->
+          <img src="images/logo.png" alt="SLNS Enterprises" style="max-width:200px;width:100%;height:auto;"
+            onerror="this.style.display='none'; document.getElementById('contact-logo-ph').style.display='flex'"/>
+          <div id="contact-logo-ph" class="img-placeholder contact-logo-ph" style="display:none;">
+            <i class="fas fa-image"></i><div class="ph-hint">images/logo.png</div>
+          </div>
+        </div>
+      </div>
+      <div class="contact-form-card reveal">
+        <div class="form-title">Send an Enquiry</div>
+        <div class="form-subtitle">We'll get back to you as soon as possible.</div>
+        <form id="contact-form" novalidate>
+          <div class="form-row">
+            <div class="form-group"><label for="name">Full Name *</label><input type="text" id="name" name="name" placeholder="Your name" required/></div>
+            <div class="form-group"><label for="phone">Phone Number *</label><input type="tel" id="phone" name="phone" placeholder="+91 XXXXX XXXXX" required/></div>
+          </div>
+          <div class="form-group"><label for="hospital">Hospital / Organisation</label><input type="text" id="hospital" name="hospital" placeholder="Your hospital or company name"/></div>
+          <div class="form-group">
+            <label for="service">Service Required</label>
+            <select id="service" name="service">
+              <option value="">Select a service…</option>
+              <option>Hospital Linen Washing &amp; Delivery</option>
+              <option>Private / Home Laundry</option>
+              <option>Industrial / Commercial Laundry</option>
+              <option>Dry Cleaning</option>
+              <option>Tender / Contract Enquiry</option>
+              <option>Other</option>
+            </select>
+          </div>
+          <div class="form-group"><label for="message">Message</label><textarea id="message" name="message" placeholder="Tell us about your requirements…"></textarea></div>
+          <button type="submit" class="form-submit" id="form-submit-btn"><i class="fas fa-paper-plane"></i> Send Enquiry</button>
+          <div id="form-success"><i class="fas fa-check-circle"></i> &nbsp;Thank you! We'll contact you shortly.</div>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+ 
+<!-- MAP -->
+<div id="map-section">
+  <iframe src="https://maps.google.com/maps?q=Thirumalgiri+Secunderabad+Telangana&output=embed" loading="lazy" title="SLNS Enterprises Location" allowfullscreen></iframe>
+</div>
+ 
+<!-- FOOTER -->
+<footer id="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+             <img src="images/logo.png" class="footer-logo-img" alt="SLNS Enterprises"
+               onerror="this.style.display='none'; document.getElementById('footer-logo-name').style.display='block'"/>
+             <div id="footer-logo-name" class="footer-logo-name" style="display:none">S.L.N.S ENTERPRISES</div>
+        <p>Professional hospital &amp; private linen washing services in Secunderabad and Hyderabad for 15+ years.</p>
+        <p class="footer-tagline">— The Right Choice for Cleaning Solution —</p>
+        <div class="footer-social">
+          <a href="tel:+919502235652" aria-label="Call"><i class="fas fa-phone"></i></a>
+          <a href="https://wa.me/919502235652" aria-label="WhatsApp" target="_blank"><i class="fab fa-whatsapp"></i></a>
+          <a href="mailto:Slnscare25@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#about"><i class="fas fa-chevron-right"></i> About Us</a></li>
+          <li><a href="#process"><i class="fas fa-chevron-right"></i> How We Work</a></li>
+          <li><a href="#services"><i class="fas fa-chevron-right"></i> Services</a></li>
+          <li><a href="#clients"><i class="fas fa-chevron-right"></i> Our Clients</a></li>
+          <li><a href="#team"><i class="fas fa-chevron-right"></i> Team</a></li>
+          <li><a href="#gallery"><i class="fas fa-chevron-right"></i> Gallery</a></li>
+          <li><a href="#contact"><i class="fas fa-chevron-right"></i> Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="#services"><i class="fas fa-chevron-right"></i> Hospital Linen Washing</a></li>
+          <li><a href="#services"><i class="fas fa-chevron-right"></i> Private Laundry</a></li>
+          <li><a href="#services"><i class="fas fa-chevron-right"></i> Pickup &amp; Delivery 24/7</a></li>
+          <li><a href="#services"><i class="fas fa-chevron-right"></i> Ironing &amp; Pressing</a></li>
+          <li><a href="#services"><i class="fas fa-chevron-right"></i> Dry Cleaning</a></li>
+          <li><a href="#services"><i class="fas fa-chevron-right"></i> Tender Contracts</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="tel:+919502235652"><i class="fas fa-phone"></i> +91 95022 35652</a></li>
+          <li><a href="mailto:Slnscare25@gmail.com"><i class="fas fa-envelope"></i> Slnscare25@gmail.com</a></li>
+          <li><a href="#"><i class="fas fa-map-marker-alt"></i> Thirumalgiri, Secunderabad</a></li>
+          <li><a href="#"><i class="fas fa-clock"></i> Pickup 7AM | Delivery 7:30PM | 24/7</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2025 SLNS Enterprises. All rights reserved.</span>
+      <span>Designed with <i class="fas fa-heart" style="color:#EF5350"></i> in Secunderabad, Telangana</span>
+    </div>
+  </div>
+</footer>
+ 
+<!-- WHATSAPP FLOAT -->
+<a href="https://wa.me/919502235652" id="whatsapp-float" target="_blank" rel="noopener" aria-label="WhatsApp">
+  <i class="fab fa-whatsapp"></i>
+  <span class="wa-tooltip">Chat on WhatsApp</span>
+</a>
+ 
+<!-- SCROLL TOP -->
+<button id="scroll-top" aria-label="Scroll to top" onclick="window.scrollTo({top:0,behavior:'smooth'})">
+  <i class="fas fa-arrow-up"></i>
+</button>
+ 
+<script>
+  /* BUBBLES */
+  (function(){
+    const c = document.getElementById('bubbles-container');
+    for(let i=0;i<18;i++){
+      const b = document.createElement('div');
+      b.className='bubble';
+      const s=Math.random()*80+20;
+      b.style.cssText=`width:${s}px;height:${s}px;left:${Math.random()*100}%;animation-duration:${Math.random()*12+8}s;animation-delay:${Math.random()*10}s;`;
+      c.appendChild(b);
+    }
+  })();
+ 
+  /* REVEAL */
+  const ro = new IntersectionObserver((entries)=>{
+    entries.forEach((e,i)=>{ if(e.isIntersecting){ setTimeout(()=>e.target.classList.add('visible'),i*80); ro.unobserve(e.target); } });
+  },{threshold:0.1});
+  document.querySelectorAll('.reveal').forEach(el=>ro.observe(el));
+ 
+  /* SCROLL TOP */
+  const stb = document.getElementById('scroll-top');
+  window.addEventListener('scroll',()=>stb.classList.toggle('visible',scrollY>400));
+ 
+  /* ACTIVE NAV */
+  const navObs = new IntersectionObserver((entries)=>{
+    entries.forEach(e=>{ if(e.isIntersecting){ document.querySelectorAll('.nav-links a').forEach(a=>a.classList.remove('active')); const a=document.querySelector(`.nav-links a[href="#${e.target.id}"]`); if(a)a.classList.add('active'); } });
+  },{threshold:0.35});
+  document.querySelectorAll('section[id]').forEach(s=>navObs.observe(s));
+ 
+  /* HAMBURGER */
+  const hb=document.getElementById('hamburger'), nl=document.getElementById('nav-links');
+  hb.addEventListener('click',()=>nl.classList.toggle('open'));
+  hb.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' ')nl.classList.toggle('open');});
+  nl.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>nl.classList.remove('open')));
+ 
+  /* LIGHTBOX */
+  function openLightbox(src,alt){
+    const lb=document.getElementById('lightbox');
+    const img=document.getElementById('lightbox-img');
+    img.src=src; img.alt=alt;
+    lb.classList.add('open'); document.body.style.overflow='hidden';
+  }
+  function closeLightbox(e){
+    const lb=document.getElementById('lightbox');
+    if(!e||e.target===lb||e.target.id==='lightbox-close'||e.target.closest('#lightbox-close')){
+      lb.classList.remove('open'); document.body.style.overflow='';
+    }
+  }
+  document.addEventListener('keydown',e=>{ if(e.key==='Escape') closeLightbox(null); });
+ 
+  /* COUNTER */
+  function animCount(el,target,sfx){
+    let n=0,step=target/60;
+    const t=setInterval(()=>{ n+=step; if(n>=target){n=target;clearInterval(t);} el.innerHTML=Math.floor(n)+sfx; },25);
+  }
+  new IntersectionObserver((entries)=>{
+    entries.forEach(entry=>{
+      if(entry.isIntersecting){
+        document.querySelectorAll('.stat-num').forEach(el=>{
+          const sup=el.querySelector('sup');
+          const sfx=sup?sup.outerHTML:'';
+          const num=parseInt(el.textContent.replace(/\D/g,''));
+          el.innerHTML='0'+sfx; animCount(el,num,sfx);
+        });
+      }
+    });
+  },{threshold:0.5}).observe(document.getElementById('stats-bar'));
+ 
+  /* FORM */
+  document.getElementById('contact-form').addEventListener('submit',function(e){
+    e.preventDefault();
+    if(!document.getElementById('name').value.trim()||!document.getElementById('phone').value.trim()){ alert('Please fill in your Name and Phone Number.'); return; }
+    document.getElementById('form-success').style.display='block';
+    this.reset();
+    setTimeout(()=>document.getElementById('form-success').style.display='none',5000);
+  });
+ 
+  /* NAVBAR SHADOW */
+  window.addEventListener('scroll',()=>{ document.getElementById('navbar').style.boxShadow=scrollY>10?'0 4px 24px rgba(11,61,145,0.12)':''; });
+</script>
+</body>
+</html>
